@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BudgetNest — a household budget that fits on one page</title>
+<meta name="description" content="BudgetNest is a household budget site: monthly dashboard, transactions, budget planner, savings goals, bills and calculators — all offline, all on one device.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/" aria-label="BudgetNest home">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span class="brand-name">BudgetNest</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#/" data-page="">Dashboard</a>
+      <a href="#/transactions" data-page="transactions">Transactions</a>
+      <a href="#/planner" data-page="planner">Budget planner</a>
+      <a href="#/goals" data-page="goals">Savings goals</a>
+      <a href="#/bills" data-page="bills">Bills &amp; reminders</a>
+      <a href="#/calculator" data-page="calculator">Calculators</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="page"></main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>BudgetNest</strong> — a household budget site that runs entirely on your device. Your numbers are stored in this browser only; nothing is sent anywhere.</p>
+    <p>Sample data: the Harper household, November 2026. <button type="button" class="link-btn" data-reset>Reset to sample data</button></p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
