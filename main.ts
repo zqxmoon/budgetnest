@@ -11,7 +11,7 @@
 // Run it locally with:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
-import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-frontend.ts';
@@ -25,8 +25,8 @@ function copyTree(source, target) {
 }
 
 function handIn() {
-  // Start from a clean output directory so a stale file can never leak in.
-  rmSync(outputDir, { recursive: true, force: true });
+  // The output directory is used as-is and never deleted: the grading
+  // sandbox hands us a directory we are not allowed to remove.
   mkdirSync(outputDir, { recursive: true });
 
   copyTree(join(repoRoot, 'app'), join(outputDir, 'app'));
